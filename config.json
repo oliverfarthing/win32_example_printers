@@ -1,0 +1,12 @@
+{
+  "PrinterModel": "EPSON ET-4850 Series",
+  "InfFile": "E_WF1YEE.INF",
+  "DriverZip": "epson674199eu.zip",
+  "ForceCleanup": false,
+  "UpdateExistingPrinters": true,
+  "Printers": [
+    { "PrinterName": "Epson ET-4850 Accounts", "PrinterIP": "10.0.0.134" },
+    { "PrinterName": "Epson ET-4850 Sales",  "PrinterIP": "10.0.0.141" }
+  ]
+}
+
